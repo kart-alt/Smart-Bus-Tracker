@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "SmartBusTracker",
+    "slug": "SmartBusTracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to show your position on the map and track buses near you",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to show your position on the map and track buses near you",
+        "NSCameraUsageDescription": "Camera access is needed for QR code scanning if enabled"
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyBf-t-CAOaefmxpoLSwZoV1JotdNWWlAJU"
+      }
+    },
+    "android": {
+      "package": "com.dharunkumar.smartbustracker",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.INTERNET",
+        "android.permission.CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBf-t-CAOaefmxpoLSwZoV1JotdNWWlAJU"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-task-manager",
+        {
+          "backgroundMode": "location"
+        }
+      ]
+    ]
+  }
+}
